@@ -12,13 +12,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 2,
-            "fetched": 6700,
+            "fetched": 6821,
             "sent_main": 0,
             "sent_near": 1
           },
           "nieruchomosci_online_sale": {
             "dropped": 2,
-            "fetched": 5556,
+            "fetched": 5659,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,19 +60,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 11440,
+      "bad": 11441,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 11440,
+      "bad": 11441,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 7702,
+      "bad": 7703,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 7702,
+      "bad": 7703,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -84,7 +84,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-11-30T12:01:39.145940+00:00",
+  "last_run": "2026-11-30T12:16:03.985033+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -217,12 +217,6 @@
       "data_wyslania": "2026-10-24T02:15:53.390195+00:00",
       "fingerprint": "3000|26.6|1|dolny sopot",
       "id": "nieruchomosci_online:24756336"
-    },
-    "nieruchomosci_online:24847175": {
-      "cena": 9400,
-      "data_wyslania": "2026-10-01T12:15:53.572084+00:00",
-      "fingerprint": "9400|90|4|przymorze",
-      "id": "nieruchomosci_online:24847175"
     },
     "nieruchomosci_online:25046176": {
       "cena": 3500,
@@ -11965,6 +11959,12 @@
       "data_wyslania": "2026-11-28T18:31:22.090018+00:00",
       "fingerprint": "974000|71.71|4|chwarzno-wiczlino",
       "id": "nieruchomosci_online_sale:27157583"
+    },
+    "nieruchomosci_online_sale:27158416": {
+      "cena": 819000,
+      "data_wyslania": "2026-11-30T12:16:03.985033+00:00",
+      "fingerprint": "819000|62.12|3|jasień",
+      "id": "nieruchomosci_online_sale:27158416"
     },
     "nieruchomosci_online_sale:27158553": {
       "cena": 764900,
