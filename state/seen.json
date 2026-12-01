@@ -12,13 +12,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 10,
-            "fetched": 7865,
+            "fetched": 7986,
             "sent_main": 7,
             "sent_near": 1
           },
           "nieruchomosci_online_sale": {
             "dropped": 5,
-            "fetched": 7081,
+            "fetched": 7189,
             "sent_main": 2,
             "sent_near": 0
           },
@@ -60,19 +60,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 11548,
+      "bad": 11549,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 11548,
+      "bad": 11549,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 7810,
+      "bad": 7811,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 7810,
+      "bad": 7811,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -84,7 +84,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-01T14:46:11.754104+00:00",
+  "last_run": "2026-12-01T15:01:29.822289+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -8455,12 +8455,6 @@
       "data_wyslania": "2026-10-03T09:31:04.967585+00:00",
       "fingerprint": "739000|41|2|brodwino",
       "id": "nieruchomosci_online_sale:27014340"
-    },
-    "nieruchomosci_online_sale:27014568": {
-      "cena": 529000,
-      "data_wyslania": "2026-10-02T15:01:22.907992+00:00",
-      "fingerprint": "529000|46.6|2|karwiny",
-      "id": "nieruchomosci_online_sale:27014568"
     },
     "nieruchomosci_online_sale:27014924": {
       "cena": 524000,
