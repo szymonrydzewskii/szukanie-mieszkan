@@ -11,14 +11,14 @@
         ],
         "sources": {
           "nieruchomosci_online": {
-            "dropped": 3,
-            "fetched": 5368,
+            "dropped": 5,
+            "fetched": 5490,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 1,
-            "fetched": 4525,
+            "fetched": 4627,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,31 +60,31 @@
       "last_error": null
     },
     "olx": {
-      "bad": 11624,
+      "bad": 11625,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 11624,
+      "bad": 11625,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 7886,
+      "bad": 7887,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 7886,
+      "bad": 7887,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
   "high_water": {
-    "nieruchomosci_online": "000027168382",
+    "nieruchomosci_online": "000027168818",
     "nieruchomosci_online_sale": "000027167918",
     "olx": "2026-08-11T14:57:32+02:00",
     "olx_sale": "2026-08-11T14:58:24+02:00",
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-02T09:46:03.740696+00:00",
+  "last_run": "2026-12-02T10:01:32.024612+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -285,9 +285,9 @@
       "id": "nieruchomosci_online:25630560"
     },
     "nieruchomosci_online:25647472": {
-      "cena": 2450,
-      "data_wyslania": "2026-12-02T03:15:58.833666+00:00",
-      "fingerprint": "2450|47|2|działki leśne",
+      "cena": 2000,
+      "data_wyslania": "2026-12-02T10:01:32.024612+00:00",
+      "fingerprint": "2000|47|2|działki leśne",
       "id": "nieruchomosci_online:25647472"
     },
     "nieruchomosci_online:25700300": {
@@ -4885,6 +4885,12 @@
       "data_wyslania": "2026-12-01T23:45:58.849536+00:00",
       "fingerprint": "3200|40|2|śródmieście",
       "id": "nieruchomosci_online:27168382"
+    },
+    "nieruchomosci_online:27168818": {
+      "cena": 7500,
+      "data_wyslania": "2026-12-02T10:01:32.024612+00:00",
+      "fingerprint": "7500|81|3|kolibki",
+      "id": "nieruchomosci_online:27168818"
     },
     "nieruchomosci_online_sale:23659596": {
       "cena": 690000,
