@@ -12,13 +12,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 1,
-            "fetched": 5412,
+            "fetched": 5535,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
-            "dropped": 2,
-            "fetched": 4789,
+            "dropped": 3,
+            "fetched": 4897,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,19 +60,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12109,
+      "bad": 12110,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12109,
+      "bad": 12110,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8371,
+      "bad": 8372,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8371,
+      "bad": 8372,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -84,7 +84,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-07T09:31:12.799630+00:00",
+  "last_run": "2026-12-07T09:46:01.619079+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -1333,18 +1333,6 @@
       "data_wyslania": "2026-11-22T03:15:57.298873+00:00",
       "fingerprint": "2200|63|3|obłuże",
       "id": "nieruchomosci_online:27027852"
-    },
-    "nieruchomosci_online:27027968": {
-      "cena": 2000,
-      "data_wyslania": "2026-10-08T09:45:53.050496+00:00",
-      "fingerprint": "2000|35|2|dolny sopot",
-      "id": "nieruchomosci_online:27027968"
-    },
-    "nieruchomosci_online:27027969": {
-      "cena": 4900,
-      "data_wyslania": "2026-10-08T09:45:53.050496+00:00",
-      "fingerprint": "4900|100|3|wzgórze św. maksymiliana",
-      "id": "nieruchomosci_online:27027969"
     },
     "nieruchomosci_online:27027973": {
       "cena": 4000,
@@ -6902,12 +6890,6 @@
       "fingerprint": "729000|45.6|2|śródmieście",
       "id": "nieruchomosci_online_sale:26960635"
     },
-    "nieruchomosci_online_sale:26960660": {
-      "cena": 679000,
-      "data_wyslania": "2026-10-08T09:45:53.050496+00:00",
-      "fingerprint": "679000|50|3|jasień",
-      "id": "nieruchomosci_online_sale:26960660"
-    },
     "nieruchomosci_online_sale:26961375": {
       "cena": 3399000,
       "data_wyslania": "2026-11-10T14:01:42.270353+00:00",
@@ -7281,9 +7263,9 @@
       "id": "nieruchomosci_online_sale:26988236"
     },
     "nieruchomosci_online_sale:26988523": {
-      "cena": 555000,
-      "data_wyslania": "2026-10-28T10:01:30.113081+00:00",
-      "fingerprint": "555000|45|2|jasień",
+      "cena": 554000,
+      "data_wyslania": "2026-12-07T09:46:01.619079+00:00",
+      "fingerprint": "554000|45|2|jasień",
       "id": "nieruchomosci_online_sale:26988523"
     },
     "nieruchomosci_online_sale:26989757": {
@@ -7915,12 +7897,6 @@
       "data_wyslania": "2026-10-11T16:45:55.346077+00:00",
       "fingerprint": "1790000|119.59|4|oliwa",
       "id": "nieruchomosci_online_sale:27022178"
-    },
-    "nieruchomosci_online_sale:27022438": {
-      "cena": 549000,
-      "data_wyslania": "2026-10-08T09:45:53.050496+00:00",
-      "fingerprint": "549000|46|2|przymorze",
-      "id": "nieruchomosci_online_sale:27022438"
     },
     "nieruchomosci_online_sale:27022473": {
       "cena": 690000,
