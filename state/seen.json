@@ -58,13 +58,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 1,
-            "fetched": 2091,
+            "fetched": 2214,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 2,
-            "fetched": 1820,
+            "fetched": 1927,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -106,19 +106,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12178,
+      "bad": 12179,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12178,
+      "bad": 12179,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8440,
+      "bad": 8441,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8440,
+      "bad": 8441,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -130,7 +130,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-08T03:01:27.605442+00:00",
+  "last_run": "2026-12-08T03:15:51.372019+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -222,6 +222,12 @@
       "fingerprint": "2990|38|2|wzgórze św. maksymiliana",
       "id": "nieruchomosci_online:23392605"
     },
+    "nieruchomosci_online:23454683": {
+      "cena": 5500,
+      "data_wyslania": "2026-12-08T03:15:51.372019+00:00",
+      "fingerprint": "5500|96|4|witomino",
+      "id": "nieruchomosci_online:23454683"
+    },
     "nieruchomosci_online:23529949": {
       "cena": 2300,
       "data_wyslania": "2026-10-26T11:01:26.744994+00:00",
@@ -263,6 +269,12 @@
       "data_wyslania": "2026-10-24T02:15:53.390195+00:00",
       "fingerprint": "3000|26.6|1|dolny sopot",
       "id": "nieruchomosci_online:24756336"
+    },
+    "nieruchomosci_online:24887734": {
+      "cena": 2600,
+      "data_wyslania": "2026-12-08T03:15:51.372019+00:00",
+      "fingerprint": "2600|30|2|grabówek",
+      "id": "nieruchomosci_online:24887734"
     },
     "nieruchomosci_online:25046176": {
       "cena": 2999,
@@ -311,6 +323,12 @@
       "data_wyslania": "2026-11-30T03:16:01.716009+00:00",
       "fingerprint": "4000|100|3|redłowo",
       "id": "nieruchomosci_online:25491795"
+    },
+    "nieruchomosci_online:25505066": {
+      "cena": 2500,
+      "data_wyslania": "2026-12-08T03:15:51.372019+00:00",
+      "fingerprint": "2500|38|2|śródmieście",
+      "id": "nieruchomosci_online:25505066"
     },
     "nieruchomosci_online:25601024": {
       "cena": 1600,
@@ -497,6 +515,12 @@
       "data_wyslania": "2026-11-26T03:15:49.379231+00:00",
       "fingerprint": "4500|52.62|2|dolny sopot",
       "id": "nieruchomosci_online:26609221"
+    },
+    "nieruchomosci_online:26630993": {
+      "cena": 7999,
+      "data_wyslania": "2026-12-08T03:15:51.372019+00:00",
+      "fingerprint": "7999|61.23|2|śródmieście",
+      "id": "nieruchomosci_online:26630993"
     },
     "nieruchomosci_online:26650203": {
       "cena": 2800,
