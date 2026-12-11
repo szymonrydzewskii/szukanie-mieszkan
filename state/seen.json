@@ -12,13 +12,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 2,
-            "fetched": 7133,
+            "fetched": 7256,
             "sent_main": 2,
             "sent_near": 2
           },
           "nieruchomosci_online_sale": {
-            "dropped": 6,
-            "fetched": 6032,
+            "dropped": 7,
+            "fetched": 6130,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,31 +60,31 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12511,
+      "bad": 12512,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12511,
+      "bad": 12512,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8773,
+      "bad": 8774,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8773,
+      "bad": 8774,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
   "high_water": {
     "nieruchomosci_online": "000027188858",
-    "nieruchomosci_online_sale": "000027189822",
+    "nieruchomosci_online_sale": "000027190095",
     "olx": "2026-08-11T14:57:32+02:00",
     "olx_sale": "2026-08-11T14:58:24+02:00",
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-11T13:01:33.917455+00:00",
+  "last_run": "2026-12-11T13:16:04.707954+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -5156,12 +5156,6 @@
       "fingerprint": "2396000|90|3|śródmieście",
       "id": "nieruchomosci_online_sale:26425195"
     },
-    "nieruchomosci_online_sale:26426752": {
-      "cena": 1149000,
-      "data_wyslania": "2026-10-12T13:15:58.198210+00:00",
-      "fingerprint": "1149000|106.6|5|śródmieście",
-      "id": "nieruchomosci_online_sale:26426752"
-    },
     "nieruchomosci_online_sale:26439971": {
       "cena": 839000,
       "data_wyslania": "2026-11-22T11:46:06.373421+00:00",
@@ -7274,12 +7268,6 @@
       "fingerprint": "549000|50.77|2|stogi",
       "id": "nieruchomosci_online_sale:26985224"
     },
-    "nieruchomosci_online_sale:26985288": {
-      "cena": 486000,
-      "data_wyslania": "2026-10-12T13:15:58.198210+00:00",
-      "fingerprint": "486000|32.4|1|vii dwór",
-      "id": "nieruchomosci_online_sale:26985288"
-    },
     "nieruchomosci_online_sale:26985373": {
       "cena": 464000,
       "data_wyslania": "2026-10-15T14:46:01.510737+00:00",
@@ -8041,12 +8029,6 @@
       "data_wyslania": "2026-10-23T14:01:38.090818+00:00",
       "fingerprint": "449000|31|1|wzgórze św. maksymiliana",
       "id": "nieruchomosci_online_sale:27033536"
-    },
-    "nieruchomosci_online_sale:27033539": {
-      "cena": 1079000,
-      "data_wyslania": "2026-10-12T13:15:58.198210+00:00",
-      "fingerprint": "1079000|72.59|3|piecki-migowo",
-      "id": "nieruchomosci_online_sale:27033539"
     },
     "nieruchomosci_online_sale:27033557": {
       "cena": 720000,
@@ -11593,6 +11575,12 @@
       "data_wyslania": "2026-12-11T12:01:33.908754+00:00",
       "fingerprint": "2799000|75|3|dolny sopot",
       "id": "nieruchomosci_online_sale:27189822"
+    },
+    "nieruchomosci_online_sale:27190095": {
+      "cena": 1469000,
+      "data_wyslania": "2026-12-11T13:16:04.707954+00:00",
+      "fingerprint": "1469000|67.93|3|letnica",
+      "id": "nieruchomosci_online_sale:27190095"
     }
   },
   "version": 1
