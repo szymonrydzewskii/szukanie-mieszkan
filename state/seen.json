@@ -12,13 +12,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 1,
-            "fetched": 6395,
+            "fetched": 6518,
             "sent_main": 2,
             "sent_near": 2
           },
           "nieruchomosci_online_sale": {
-            "dropped": 3,
-            "fetched": 5456,
+            "dropped": 4,
+            "fetched": 5550,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,19 +60,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12505,
+      "bad": 12506,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12505,
+      "bad": 12506,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8767,
+      "bad": 8768,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8767,
+      "bad": 8768,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -84,7 +84,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-11T11:31:12.692595+00:00",
+  "last_run": "2026-12-11T11:46:00.938807+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -1375,18 +1375,6 @@
       "data_wyslania": "2026-11-23T03:16:00.331869+00:00",
       "fingerprint": "2500|52|2|karwiny",
       "id": "nieruchomosci_online:27035417"
-    },
-    "nieruchomosci_online:27036429": {
-      "cena": 5300,
-      "data_wyslania": "2026-10-12T11:31:13.943742+00:00",
-      "fingerprint": "5300|90|3|kamienna góra",
-      "id": "nieruchomosci_online:27036429"
-    },
-    "nieruchomosci_online:27036430": {
-      "cena": 5300,
-      "data_wyslania": "2026-10-12T11:45:56.474782+00:00",
-      "fingerprint": "5300|76|4|karlikowo",
-      "id": "nieruchomosci_online:27036430"
     },
     "nieruchomosci_online:27036722": {
       "cena": 4700,
@@ -9033,9 +9021,9 @@
       "id": "nieruchomosci_online_sale:27066067"
     },
     "nieruchomosci_online_sale:27066512": {
-      "cena": 1299000,
-      "data_wyslania": "2026-11-24T10:16:08.903895+00:00",
-      "fingerprint": "1299000|98|3|wrzeszcz",
+      "cena": 1249000,
+      "data_wyslania": "2026-12-11T11:46:00.938807+00:00",
+      "fingerprint": "1249000|98|3|wrzeszcz",
       "id": "nieruchomosci_online_sale:27066512"
     },
     "nieruchomosci_online_sale:27066544": {
