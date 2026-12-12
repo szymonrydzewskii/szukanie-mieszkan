@@ -13,13 +13,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 1,
-            "fetched": 5820,
+            "fetched": 5942,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 1,
-            "fetched": 4957,
+            "fetched": 5061,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -61,19 +61,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12599,
+      "bad": 12600,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12599,
+      "bad": 12600,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8861,
+      "bad": 8862,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8861,
+      "bad": 8862,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -85,7 +85,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-12T10:45:52.375905+00:00",
+  "last_run": "2026-12-12T11:01:31.785028+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -6609,12 +6609,6 @@
       "fingerprint": "1370000|54.03|2|przylesie",
       "id": "nieruchomosci_online_sale:26912871"
     },
-    "nieruchomosci_online_sale:26913247": {
-      "cena": 625000,
-      "data_wyslania": "2026-10-13T10:45:54.435867+00:00",
-      "fingerprint": "625000|35.48|2|wyspa spichrzów",
-      "id": "nieruchomosci_online_sale:26913247"
-    },
     "nieruchomosci_online_sale:26913943": {
       "cena": 779000,
       "data_wyslania": "2026-11-18T22:46:05.210774+00:00",
@@ -6638,12 +6632,6 @@
       "data_wyslania": "2026-10-14T12:31:19.516757+00:00",
       "fingerprint": "1350000|93|3|główne miasto",
       "id": "nieruchomosci_online_sale:26917454"
-    },
-    "nieruchomosci_online_sale:26918232": {
-      "cena": 415000,
-      "data_wyslania": "2026-10-13T10:45:54.435867+00:00",
-      "fingerprint": "415000|45|2|chylonia",
-      "id": "nieruchomosci_online_sale:26918232"
     },
     "nieruchomosci_online_sale:26918276": {
       "cena": 609000,
@@ -7641,12 +7629,6 @@
       "fingerprint": "549000|55.6|3|witomino",
       "id": "nieruchomosci_online_sale:27012923"
     },
-    "nieruchomosci_online_sale:27012986": {
-      "cena": 760000,
-      "data_wyslania": "2026-10-13T10:45:54.435867+00:00",
-      "fingerprint": "760000|38.61|2|wyspa spichrzów",
-      "id": "nieruchomosci_online_sale:27012986"
-    },
     "nieruchomosci_online_sale:27013172": {
       "cena": 5200000,
       "data_wyslania": "2026-12-03T03:16:01.223148+00:00",
@@ -7694,12 +7676,6 @@
       "data_wyslania": "2026-11-20T00:15:58.519841+00:00",
       "fingerprint": "1450000|105|4|śródmieście",
       "id": "nieruchomosci_online_sale:27016328"
-    },
-    "nieruchomosci_online_sale:27016446": {
-      "cena": 895000,
-      "data_wyslania": "2026-10-13T10:45:54.435867+00:00",
-      "fingerprint": "895000|38.83|2|przymorze małe",
-      "id": "nieruchomosci_online_sale:27016446"
     },
     "nieruchomosci_online_sale:27016493": {
       "cena": 3500000,
@@ -8192,12 +8168,6 @@
       "data_wyslania": "2026-10-20T09:15:53.427076+00:00",
       "fingerprint": "1180000|60.5|3|redłowo",
       "id": "nieruchomosci_online_sale:27039232"
-    },
-    "nieruchomosci_online_sale:27039313": {
-      "cena": 589000,
-      "data_wyslania": "2026-10-13T11:01:21.640475+00:00",
-      "fingerprint": "589000|33|2|orunia górna",
-      "id": "nieruchomosci_online_sale:27039313"
     },
     "nieruchomosci_online_sale:27039600": {
       "cena": 769000,
