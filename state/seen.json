@@ -58,14 +58,14 @@
         ],
         "sources": {
           "nieruchomosci_online": {
-            "dropped": 0,
-            "fetched": 2074,
+            "dropped": 1,
+            "fetched": 2196,
             "sent_main": 0,
-            "sent_near": 0
+            "sent_near": 1
           },
           "nieruchomosci_online_sale": {
             "dropped": 0,
-            "fetched": 1734,
+            "fetched": 1836,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -107,19 +107,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12665,
+      "bad": 12666,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12665,
+      "bad": 12666,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8927,
+      "bad": 8928,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8927,
+      "bad": 8928,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -131,7 +131,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-13T03:01:31.176697+00:00",
+  "last_run": "2026-12-13T03:15:59.469807+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -140,9 +140,9 @@
       "id": "nieruchomosci_online:21011809"
     },
     "nieruchomosci_online:21012575": {
-      "cena": 3500,
-      "data_wyslania": "2026-11-20T11:16:13.245887+00:00",
-      "fingerprint": "3500|51|2|dolny sopot",
+      "cena": 2900,
+      "data_wyslania": "2026-12-13T03:15:59.469807+00:00",
+      "fingerprint": "2900|51|2|dolny sopot",
       "id": "nieruchomosci_online:21012575"
     },
     "nieruchomosci_online:21398364": {
@@ -487,6 +487,12 @@
       "fingerprint": "2100|32|1|oksywie",
       "id": "nieruchomosci_online:26376319"
     },
+    "nieruchomosci_online:26376321": {
+      "cena": 2400,
+      "data_wyslania": "2026-12-13T03:15:59.469807+00:00",
+      "fingerprint": "2400|45|2|oksywie",
+      "id": "nieruchomosci_online:26376321"
+    },
     "nieruchomosci_online:26382502": {
       "cena": 6750,
       "data_wyslania": "2026-12-05T21:16:04.750180+00:00",
@@ -510,6 +516,12 @@
       "data_wyslania": "2026-10-21T02:15:56.051686+00:00",
       "fingerprint": "4950|74|4|wyścigi",
       "id": "nieruchomosci_online:26564195"
+    },
+    "nieruchomosci_online:26572518": {
+      "cena": 3850,
+      "data_wyslania": "2026-12-13T03:15:59.469807+00:00",
+      "fingerprint": "3850|53.5|2|śródmieście",
+      "id": "nieruchomosci_online:26572518"
     },
     "nieruchomosci_online:26609221": {
       "cena": 4500,
@@ -1915,6 +1927,12 @@
       "fingerprint": "3500|58.3|2|działki leśne",
       "id": "nieruchomosci_online:27063472"
     },
+    "nieruchomosci_online:27063633": {
+      "cena": 3300,
+      "data_wyslania": "2026-12-13T03:15:59.469807+00:00",
+      "fingerprint": "3300|58|2|śródmieście",
+      "id": "nieruchomosci_online:27063633"
+    },
     "nieruchomosci_online:27064301": {
       "cena": 4500,
       "data_wyslania": "2026-10-22T17:45:53.307003+00:00",
@@ -3272,9 +3290,9 @@
       "id": "nieruchomosci_online:27126857"
     },
     "nieruchomosci_online:27127071": {
-      "cena": 3200,
-      "data_wyslania": "2026-11-16T10:01:24.147904+00:00",
-      "fingerprint": "3200|38|2|wzgórze św. maksymiliana",
+      "cena": 3000,
+      "data_wyslania": "2026-12-13T03:15:59.469807+00:00",
+      "fingerprint": "3000|38|2|wzgórze św. maksymiliana",
       "id": "nieruchomosci_online:27127071"
     },
     "nieruchomosci_online:27127168": {
