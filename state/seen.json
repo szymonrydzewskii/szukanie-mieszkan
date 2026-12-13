@@ -12,13 +12,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 1,
-            "fetched": 5246,
+            "fetched": 5368,
             "sent_main": 0,
             "sent_near": 1
           },
           "nieruchomosci_online_sale": {
             "dropped": 0,
-            "fetched": 4393,
+            "fetched": 4496,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,19 +60,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12691,
+      "bad": 12692,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12691,
+      "bad": 12692,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8953,
+      "bad": 8954,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8953,
+      "bad": 8954,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -84,7 +84,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-13T09:15:49.827281+00:00",
+  "last_run": "2026-12-13T09:31:10.748758+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -9602,6 +9602,12 @@
       "fingerprint": "1199000|112|4|siedlce",
       "id": "nieruchomosci_online_sale:27098765"
     },
+    "nieruchomosci_online_sale:27098775": {
+      "cena": 979000,
+      "data_wyslania": "2026-12-13T09:31:10.748758+00:00",
+      "fingerprint": "979000|53.07|2|redłowo",
+      "id": "nieruchomosci_online_sale:27098775"
+    },
     "nieruchomosci_online_sale:27098944": {
       "cena": 425000,
       "data_wyslania": "2026-11-25T09:46:01.497354+00:00",
@@ -11191,6 +11197,12 @@
       "data_wyslania": "2026-12-03T07:01:36.478510+00:00",
       "fingerprint": "899000|45|3|karlikowo",
       "id": "nieruchomosci_online_sale:27171444"
+    },
+    "nieruchomosci_online_sale:27171752": {
+      "cena": 3700000,
+      "data_wyslania": "2026-12-13T09:31:10.748758+00:00",
+      "fingerprint": "3700000|90.3|2|śródmieście",
+      "id": "nieruchomosci_online_sale:27171752"
     },
     "nieruchomosci_online_sale:27171769": {
       "cena": 795000,
