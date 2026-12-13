@@ -12,13 +12,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 3,
-            "fetched": 9272,
+            "fetched": 9394,
             "sent_main": 0,
             "sent_near": 1
           },
           "nieruchomosci_online_sale": {
             "dropped": 1,
-            "fetched": 7899,
+            "fetched": 8007,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,19 +60,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12724,
+      "bad": 12725,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12724,
+      "bad": 12725,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 8986,
+      "bad": 8987,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 8986,
+      "bad": 8987,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -84,7 +84,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-13T17:31:12.141739+00:00",
+  "last_run": "2026-12-13T17:46:02.626211+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -944,12 +944,6 @@
       "fingerprint": "2800|62|2|dolny sopot",
       "id": "nieruchomosci_online:26974881"
     },
-    "nieruchomosci_online:26975237": {
-      "cena": 2200,
-      "data_wyslania": "2026-10-14T17:45:49.148607+00:00",
-      "fingerprint": "2200|34|2|złota karczma",
-      "id": "nieruchomosci_online:26975237"
-    },
     "nieruchomosci_online:26975363": {
       "cena": 2500,
       "data_wyslania": "2026-10-31T15:31:07.754748+00:00",
@@ -1057,12 +1051,6 @@
       "data_wyslania": "2026-10-15T12:15:53.457015+00:00",
       "fingerprint": "4500|65|3|górny sopot",
       "id": "nieruchomosci_online:26980292"
-    },
-    "nieruchomosci_online:26981466": {
-      "cena": 2500,
-      "data_wyslania": "2026-10-14T17:45:49.148607+00:00",
-      "fingerprint": "2500|43|3|złota karczma",
-      "id": "nieruchomosci_online:26981466"
     },
     "nieruchomosci_online:26981575": {
       "cena": 3300,
@@ -1405,12 +1393,6 @@
       "data_wyslania": "2026-10-14T18:31:17.083674+00:00",
       "fingerprint": "2400|50|2|chwarzno",
       "id": "nieruchomosci_online:27044420"
-    },
-    "nieruchomosci_online:27044424": {
-      "cena": 2900,
-      "data_wyslania": "2026-10-14T17:31:19.441572+00:00",
-      "fingerprint": "2900|43|2|karlikowo",
-      "id": "nieruchomosci_online:27044424"
     },
     "nieruchomosci_online:27044477": {
       "cena": 3400,
@@ -6481,12 +6463,6 @@
       "data_wyslania": "2026-10-27T07:15:53.373613+00:00",
       "fingerprint": "788000|50.34|2|chwarzno",
       "id": "nieruchomosci_online_sale:26911658"
-    },
-    "nieruchomosci_online_sale:26912762": {
-      "cena": 999000,
-      "data_wyslania": "2026-10-14T17:45:49.148607+00:00",
-      "fingerprint": "999000|65.11|3|orłowo",
-      "id": "nieruchomosci_online_sale:26912762"
     },
     "nieruchomosci_online_sale:26912871": {
       "cena": 1370000,
