@@ -58,13 +58,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 0,
-            "fetched": 2074,
+            "fetched": 2196,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 0,
-            "fetched": 1530,
+            "fetched": 1620,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -106,19 +106,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 12860,
+      "bad": 12861,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 12860,
+      "bad": 12861,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 9122,
+      "bad": 9123,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 9122,
+      "bad": 9123,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -130,7 +130,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-15T03:01:37.105474+00:00",
+  "last_run": "2026-12-15T03:16:04.693055+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -335,6 +335,12 @@
       "data_wyslania": "2026-12-08T03:15:51.372019+00:00",
       "fingerprint": "2500|38|2|śródmieście",
       "id": "nieruchomosci_online:25505066"
+    },
+    "nieruchomosci_online:25507893": {
+      "cena": 2300,
+      "data_wyslania": "2026-12-15T03:16:04.693055+00:00",
+      "fingerprint": "2300|26|1|śródmieście",
+      "id": "nieruchomosci_online:25507893"
     },
     "nieruchomosci_online:25601024": {
       "cena": 1600,
@@ -761,6 +767,12 @@
       "data_wyslania": "2026-11-09T03:16:00.240946+00:00",
       "fingerprint": "2300|40.5|2|brodwino",
       "id": "nieruchomosci_online:26918662"
+    },
+    "nieruchomosci_online:26921233": {
+      "cena": 2000,
+      "data_wyslania": "2026-12-15T03:16:04.693055+00:00",
+      "fingerprint": "2000|53|3|obłuże",
+      "id": "nieruchomosci_online:26921233"
     },
     "nieruchomosci_online:26924640": {
       "cena": 1800,
@@ -1410,6 +1422,12 @@
       "fingerprint": "2400|28|2|letnica",
       "id": "nieruchomosci_online:27029515"
     },
+    "nieruchomosci_online:27034106": {
+      "cena": 2700,
+      "data_wyslania": "2026-12-15T03:16:04.693055+00:00",
+      "fingerprint": "2700|63|3|dąbrowa",
+      "id": "nieruchomosci_online:27034106"
+    },
     "nieruchomosci_online:27035417": {
       "cena": 2500,
       "data_wyslania": "2026-11-23T03:16:00.331869+00:00",
@@ -1469,6 +1487,12 @@
       "data_wyslania": "2026-10-23T14:28:44.110241+00:00",
       "fingerprint": "3900|72|3|piecki-migowo",
       "id": "nieruchomosci_online:27044897"
+    },
+    "nieruchomosci_online:27046128": {
+      "cena": 3200,
+      "data_wyslania": "2026-12-15T03:16:04.693055+00:00",
+      "fingerprint": "3200|49.6|2|dolny sopot",
+      "id": "nieruchomosci_online:27046128"
     },
     "nieruchomosci_online:27047695": {
       "cena": 3400,
