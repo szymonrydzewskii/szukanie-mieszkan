@@ -13,13 +13,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 10,
-            "fetched": 8857,
+            "fetched": 8979,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
-            "dropped": 3,
-            "fetched": 8118,
+            "dropped": 5,
+            "fetched": 8225,
             "sent_main": 0,
             "sent_near": 1
           },
@@ -61,19 +61,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 13115,
+      "bad": 13116,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 13115,
+      "bad": 13116,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 9377,
+      "bad": 9378,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 9377,
+      "bad": 9378,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -85,7 +85,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-17T17:31:19.656804+00:00",
+  "last_run": "2026-12-17T17:46:03.826027+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -4815,6 +4815,12 @@
       "fingerprint": "1049000|68|4|brodwino",
       "id": "nieruchomosci_online_sale:25197765"
     },
+    "nieruchomosci_online_sale:25222651": {
+      "cena": 599000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "599000|68.08|6|śródmieście",
+      "id": "nieruchomosci_online_sale:25222651"
+    },
     "nieruchomosci_online_sale:25246852": {
       "cena": 3499000,
       "data_wyslania": "2026-12-14T15:46:10.229931+00:00",
@@ -8506,9 +8512,9 @@
       "id": "nieruchomosci_online_sale:27063144"
     },
     "nieruchomosci_online_sale:27063354": {
-      "cena": 670000,
-      "data_wyslania": "2026-10-31T15:15:52.299952+00:00",
-      "fingerprint": "670000|75.13|7|działki leśne",
+      "cena": 660000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "660000|75.13|7|działki leśne",
       "id": "nieruchomosci_online_sale:27063354"
     },
     "nieruchomosci_online_sale:27063360": {
@@ -8546,6 +8552,12 @@
       "data_wyslania": "2026-11-12T09:45:58.014214+00:00",
       "fingerprint": "362088|33.84|2|wielki kack",
       "id": "nieruchomosci_online_sale:27063985"
+    },
+    "nieruchomosci_online_sale:27064137": {
+      "cena": 699000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "699000|52.29|3|jasień",
+      "id": "nieruchomosci_online_sale:27064137"
     },
     "nieruchomosci_online_sale:27064299": {
       "cena": 1279920,
@@ -8589,6 +8601,12 @@
       "fingerprint": "700000|66.33|6|śródmieście",
       "id": "nieruchomosci_online_sale:27065397"
     },
+    "nieruchomosci_online_sale:27065398": {
+      "cena": 749999,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "749999|42.29|2|królewskie wzgórze",
+      "id": "nieruchomosci_online_sale:27065398"
+    },
     "nieruchomosci_online_sale:27065669": {
       "cena": 630000,
       "data_wyslania": "2026-11-04T10:16:04.098919+00:00",
@@ -8596,9 +8614,9 @@
       "id": "nieruchomosci_online_sale:27065669"
     },
     "nieruchomosci_online_sale:27065897": {
-      "cena": 1800000,
-      "data_wyslania": "2026-10-31T15:31:07.754748+00:00",
-      "fingerprint": "1800000|77.4|3|śródmieście",
+      "cena": 1799000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "1799000|77.4|3|śródmieście",
       "id": "nieruchomosci_online_sale:27065897"
     },
     "nieruchomosci_online_sale:27066067": {
@@ -8732,6 +8750,12 @@
       "data_wyslania": "2026-11-03T10:15:57.810429+00:00",
       "fingerprint": "1900000|55|2|śródmieście",
       "id": "nieruchomosci_online_sale:27070595"
+    },
+    "nieruchomosci_online_sale:27070741": {
+      "cena": 1850000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "1850000|67|4|śródmieście",
+      "id": "nieruchomosci_online_sale:27070741"
     },
     "nieruchomosci_online_sale:27071454": {
       "cena": 649000,
@@ -9104,6 +9128,12 @@
       "data_wyslania": "2026-12-16T23:16:02.361109+00:00",
       "fingerprint": "849000|42.1|2|wyspa spichrzów",
       "id": "nieruchomosci_online_sale:27088418"
+    },
+    "nieruchomosci_online_sale:27088489": {
+      "cena": 349000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "349000|23.86|1|młyniska",
+      "id": "nieruchomosci_online_sale:27088489"
     },
     "nieruchomosci_online_sale:27088713": {
       "cena": 1199000,
@@ -9867,6 +9897,12 @@
       "fingerprint": "3900000|89.2|3|dolny sopot",
       "id": "nieruchomosci_online_sale:27118713"
     },
+    "nieruchomosci_online_sale:27119072": {
+      "cena": 799000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "799000|68|3|siedlce",
+      "id": "nieruchomosci_online_sale:27119072"
+    },
     "nieruchomosci_online_sale:27119089": {
       "cena": 769000,
       "data_wyslania": "2026-11-12T21:01:25.392129+00:00",
@@ -10005,6 +10041,12 @@
       "fingerprint": "2500000|98.47|3|wrzeszcz górny",
       "id": "nieruchomosci_online_sale:27124768"
     },
+    "nieruchomosci_online_sale:27125124": {
+      "cena": 447000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "447000|27|1|chwarzno",
+      "id": "nieruchomosci_online_sale:27125124"
+    },
     "nieruchomosci_online_sale:27125338": {
       "cena": 940000,
       "data_wyslania": "2026-11-15T08:01:21.254265+00:00",
@@ -10047,6 +10089,12 @@
       "fingerprint": "655000|42|3|przymorze",
       "id": "nieruchomosci_online_sale:27126938"
     },
+    "nieruchomosci_online_sale:27126986": {
+      "cena": 799000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "799000|69.64|3|orunia górna",
+      "id": "nieruchomosci_online_sale:27126986"
+    },
     "nieruchomosci_online_sale:27126987": {
       "cena": 1210200,
       "data_wyslania": "2026-12-07T15:01:25.767018+00:00",
@@ -10070,6 +10118,12 @@
       "data_wyslania": "2026-11-18T14:01:38.510625+00:00",
       "fingerprint": "530000|54.6|3|orunia",
       "id": "nieruchomosci_online_sale:27127519"
+    },
+    "nieruchomosci_online_sale:27127804": {
+      "cena": 569000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "569000|34.75|2|przymorze",
+      "id": "nieruchomosci_online_sale:27127804"
     },
     "nieruchomosci_online_sale:27128798": {
       "cena": 499900,
@@ -10136,6 +10190,12 @@
       "data_wyslania": "2026-11-17T14:31:18.122353+00:00",
       "fingerprint": "2400000|83.4|3|świemirowo",
       "id": "nieruchomosci_online_sale:27131856"
+    },
+    "nieruchomosci_online_sale:27132157": {
+      "cena": 699000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "699000|48.2|2|zaspa",
+      "id": "nieruchomosci_online_sale:27132157"
     },
     "nieruchomosci_online_sale:27132483": {
       "cena": 1044000,
@@ -10743,6 +10803,12 @@
       "fingerprint": "2690000|107.44|5|dolny sopot",
       "id": "nieruchomosci_online_sale:27152632"
     },
+    "nieruchomosci_online_sale:27152947": {
+      "cena": 1399900,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "1399900|37.5|2|jelitkowo",
+      "id": "nieruchomosci_online_sale:27152947"
+    },
     "nieruchomosci_online_sale:27152952": {
       "cena": 579000,
       "data_wyslania": "2026-11-29T22:46:00.557998+00:00",
@@ -11025,6 +11091,12 @@
       "fingerprint": "1849000|100|4|górny sopot",
       "id": "nieruchomosci_online_sale:27168997"
     },
+    "nieruchomosci_online_sale:27169312": {
+      "cena": 490000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "490000|31.6|1|oliwa",
+      "id": "nieruchomosci_online_sale:27169312"
+    },
     "nieruchomosci_online_sale:27169342": {
       "cena": 649000,
       "data_wyslania": "2026-12-02T11:46:09.110183+00:00",
@@ -11102,6 +11174,12 @@
       "data_wyslania": "2026-12-03T11:01:37.242975+00:00",
       "fingerprint": "1500000|69|3|dolny sopot",
       "id": "nieruchomosci_online_sale:27172062"
+    },
+    "nieruchomosci_online_sale:27172145": {
+      "cena": 2299000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "2299000|92.98|3|oliwa",
+      "id": "nieruchomosci_online_sale:27172145"
     },
     "nieruchomosci_online_sale:27172574": {
       "cena": 599000,
@@ -11540,6 +11618,12 @@
       "data_wyslania": "2026-12-12T10:15:51.966990+00:00",
       "fingerprint": "1200000|67|3|dolny sopot",
       "id": "nieruchomosci_online_sale:27191503"
+    },
+    "nieruchomosci_online_sale:27191701": {
+      "cena": 629000,
+      "data_wyslania": "2026-12-17T17:46:03.826027+00:00",
+      "fingerprint": "629000|47.6|2|orunia górna - gdańsk południe",
+      "id": "nieruchomosci_online_sale:27191701"
     },
     "nieruchomosci_online_sale:27191706": {
       "cena": 1085000,
