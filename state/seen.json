@@ -13,13 +13,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 11,
-            "fetched": 9101,
+            "fetched": 9223,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 5,
-            "fetched": 8332,
+            "fetched": 8439,
             "sent_main": 0,
             "sent_near": 1
           },
@@ -61,19 +61,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 13117,
+      "bad": 13118,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 13117,
+      "bad": 13118,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 9379,
+      "bad": 9380,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 9379,
+      "bad": 9380,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -85,7 +85,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-17T18:01:38.588753+00:00",
+  "last_run": "2026-12-17T18:16:08.847207+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -6506,12 +6506,6 @@
       "data_wyslania": "2026-11-13T09:31:11.041741+00:00",
       "fingerprint": "969000|66.38|3|piecki-migowo",
       "id": "nieruchomosci_online_sale:26908150"
-    },
-    "nieruchomosci_online_sale:26909182": {
-      "cena": 3300000,
-      "data_wyslania": "2026-10-18T18:15:54.891059+00:00",
-      "fingerprint": "3300000|133|5|dolny sopot",
-      "id": "nieruchomosci_online_sale:26909182"
     },
     "nieruchomosci_online_sale:26911658": {
       "cena": 788000,
