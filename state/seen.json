@@ -13,13 +13,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 3,
-            "fetched": 6425,
+            "fetched": 6547,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
-            "dropped": 3,
-            "fetched": 5444,
+            "dropped": 4,
+            "fetched": 5544,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -61,31 +61,31 @@
       "last_error": null
     },
     "olx": {
-      "bad": 13192,
+      "bad": 13193,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 13192,
+      "bad": 13193,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 9454,
+      "bad": 9455,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 9454,
+      "bad": 9455,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
   "high_water": {
     "nieruchomosci_online": "000027203399",
-    "nieruchomosci_online_sale": "000027202168",
+    "nieruchomosci_online_sale": "000027203714",
     "olx": "2026-08-11T14:57:32+02:00",
     "olx_sale": "2026-08-11T14:58:24+02:00",
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-18T11:45:59.015822+00:00",
+  "last_run": "2026-12-18T12:01:33.572379+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -1412,12 +1412,6 @@
       "data_wyslania": "2026-12-16T03:16:02.517703+00:00",
       "fingerprint": "9900|85|4|górny sopot",
       "id": "nieruchomosci_online:27048594"
-    },
-    "nieruchomosci_online:27050896": {
-      "cena": 2700,
-      "data_wyslania": "2026-10-19T11:46:00.063562+00:00",
-      "fingerprint": "2700|50|2|śródmieście",
-      "id": "nieruchomosci_online:27050896"
     },
     "nieruchomosci_online:27052111": {
       "cena": 2500,
@@ -11774,6 +11768,12 @@
       "data_wyslania": "2026-12-18T01:31:21.736470+00:00",
       "fingerprint": "679000|22|1|dolny sopot",
       "id": "nieruchomosci_online_sale:27202168"
+    },
+    "nieruchomosci_online_sale:27203714": {
+      "cena": 669000,
+      "data_wyslania": "2026-12-18T12:01:33.572379+00:00",
+      "fingerprint": "669000|36.14|2|górny sopot",
+      "id": "nieruchomosci_online_sale:27203714"
     }
   },
   "version": 1
