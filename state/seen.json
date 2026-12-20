@@ -13,14 +13,14 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 1,
-            "fetched": 9075,
+            "fetched": 9196,
             "sent_main": 1,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 2,
-            "fetched": 7635,
-            "sent_main": 0,
+            "fetched": 7731,
+            "sent_main": 1,
             "sent_near": 0
           },
           "olx": {
@@ -61,19 +61,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 13416,
+      "bad": 13417,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 13416,
+      "bad": 13417,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 9678,
+      "bad": 9679,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 9678,
+      "bad": 9679,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -85,7 +85,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-20T17:31:24.446025+00:00",
+  "last_run": "2026-12-20T17:46:06.260047+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -1444,9 +1444,9 @@
       "id": "nieruchomosci_online:27060982"
     },
     "nieruchomosci_online:27061367": {
-      "cena": 2500,
-      "data_wyslania": "2026-10-21T17:45:51.718318+00:00",
-      "fingerprint": "2500|54|3|łostowice",
+      "cena": 2700,
+      "data_wyslania": "2026-12-20T17:46:06.260047+00:00",
+      "fingerprint": "2700|54|3|łostowice",
       "id": "nieruchomosci_online:27061367"
     },
     "nieruchomosci_online:27061663": {
@@ -8242,9 +8242,9 @@
       "id": "nieruchomosci_online_sale:27065377"
     },
     "nieruchomosci_online_sale:27065397": {
-      "cena": 700000,
-      "data_wyslania": "2026-10-31T15:31:07.754748+00:00",
-      "fingerprint": "700000|66.33|6|śródmieście",
+      "cena": 599000,
+      "data_wyslania": "2026-12-20T17:46:06.260047+00:00",
+      "fingerprint": "599000|66.33|6|śródmieście",
       "id": "nieruchomosci_online_sale:27065397"
     },
     "nieruchomosci_online_sale:27065398": {
@@ -9224,6 +9224,12 @@
       "data_wyslania": "2026-11-05T17:31:12.571245+00:00",
       "fingerprint": "759415|40|2|wyspa spichrzów",
       "id": "nieruchomosci_online_sale:27106821"
+    },
+    "nieruchomosci_online_sale:27107264": {
+      "cena": 770000,
+      "data_wyslania": "2026-12-20T17:46:06.260047+00:00",
+      "fingerprint": "770000|62.94|3|orunia",
+      "id": "nieruchomosci_online_sale:27107264"
     },
     "nieruchomosci_online_sale:27107455": {
       "cena": 899000,
