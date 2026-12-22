@@ -13,13 +13,13 @@
         "sources": {
           "nieruchomosci_online": {
             "dropped": 0,
-            "fetched": 5122,
+            "fetched": 5243,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 1,
-            "fetched": 4116,
+            "fetched": 4214,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -61,19 +61,19 @@
       "last_error": null
     },
     "olx": {
-      "bad": 13581,
+      "bad": 13582,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 13581,
+      "bad": 13582,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 9843,
+      "bad": 9844,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 9843,
+      "bad": 9844,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
@@ -85,7 +85,7 @@
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2026-12-22T09:01:31.139619+00:00",
+  "last_run": "2026-12-22T09:16:06.727534+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -6285,12 +6285,6 @@
       "fingerprint": "633500|62.1|3|leszczynki",
       "id": "nieruchomosci_online_sale:26901504"
     },
-    "nieruchomosci_online_sale:26901618": {
-      "cena": 659000,
-      "data_wyslania": "2026-10-23T09:15:59.268148+00:00",
-      "fingerprint": "659000|53.43|3|wrzeszcz",
-      "id": "nieruchomosci_online_sale:26901618"
-    },
     "nieruchomosci_online_sale:26902889": {
       "cena": 1890000,
       "data_wyslania": "2026-12-16T08:16:02.946896+00:00",
@@ -7064,12 +7058,6 @@
       "data_wyslania": "2026-11-17T19:31:20.309571+00:00",
       "fingerprint": "699000|73.91|3|nowy świat",
       "id": "nieruchomosci_online_sale:27002137"
-    },
-    "nieruchomosci_online_sale:27003023": {
-      "cena": 574999,
-      "data_wyslania": "2026-10-23T09:15:59.268148+00:00",
-      "fingerprint": "574999|37.91|2|jasień",
-      "id": "nieruchomosci_online_sale:27003023"
     },
     "nieruchomosci_online_sale:27003598": {
       "cena": 499000,
