@@ -11,14 +11,14 @@
         ],
         "sources": {
           "nieruchomosci_online": {
-            "dropped": 2,
-            "fetched": 7017,
+            "dropped": 4,
+            "fetched": 7138,
             "sent_main": 0,
             "sent_near": 0
           },
           "nieruchomosci_online_sale": {
             "dropped": 0,
-            "fetched": 6203,
+            "fetched": 6310,
             "sent_main": 0,
             "sent_near": 0
           },
@@ -60,31 +60,31 @@
       "last_error": null
     },
     "olx": {
-      "bad": 14592,
+      "bad": 14593,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 15, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "olx_sale": {
-      "bad": 14592,
+      "bad": 14593,
       "last_error": "OLX: HTTP 403 dla params={'offset': 0, 'limit': 40, 'category_id': 14, 'city_id': 5659, 'sort_by': 'created_at:desc'} (pierwsze 300 znaków: '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//"
     },
     "trojmiasto": {
-      "bad": 10854,
+      "bad": 10855,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv"
     },
     "trojmiasto_sale": {
-      "bad": 10854,
+      "bad": 10855,
       "last_error": "Trojmiasto: HTTP 403 dla https://ogloszenia.trojmiasto.pl/nieruchomosci-sprzedam-rynek-wtorny/ (pierwsze 300 znaków: '<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-"
     }
   },
   "high_water": {
-    "nieruchomosci_online": "000027219407",
+    "nieruchomosci_online": "000027219444",
     "nieruchomosci_online_sale": "000027219266",
     "olx": "2026-08-11T14:57:32+02:00",
     "olx_sale": "2026-08-11T14:58:24+02:00",
     "trojmiasto": "000066533700",
     "trojmiasto_sale": "000066533754"
   },
-  "last_run": "2027-01-01T12:46:02.224722+00:00",
+  "last_run": "2027-01-01T13:01:24.120733+00:00",
   "seen": {
     "nieruchomosci_online:21011809": {
       "cena": 8000,
@@ -1561,12 +1561,6 @@
       "data_wyslania": "2026-11-13T10:16:01.469267+00:00",
       "fingerprint": "2450|46.5|2|stare miasto",
       "id": "nieruchomosci_online:27088862"
-    },
-    "nieruchomosci_online:27091660": {
-      "cena": 1800,
-      "data_wyslania": "2026-11-02T12:46:04.991945+00:00",
-      "fingerprint": "1800|20|1|obłuże",
-      "id": "nieruchomosci_online:27091660"
     },
     "nieruchomosci_online:27091861": {
       "cena": 1600,
@@ -4339,6 +4333,18 @@
       "data_wyslania": "2027-01-01T11:31:09.497371+00:00",
       "fingerprint": "2950|40.9|2|orłowo",
       "id": "nieruchomosci_online:27219407"
+    },
+    "nieruchomosci_online:27219434": {
+      "cena": 2000,
+      "data_wyslania": "2027-01-01T13:01:24.120733+00:00",
+      "fingerprint": "2000|43.62|2|wzgórze św. maksymiliana",
+      "id": "nieruchomosci_online:27219434"
+    },
+    "nieruchomosci_online:27219444": {
+      "cena": 3000,
+      "data_wyslania": "2027-01-01T13:01:24.120733+00:00",
+      "fingerprint": "3000|70|3|orłowo",
+      "id": "nieruchomosci_online:27219444"
     },
     "nieruchomosci_online_sale:22423126": {
       "cena": 1198000,
